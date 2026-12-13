@@ -1,0 +1,13 @@
+citHeader("To cite roundR in publications use:")
+
+citEntry(
+  entry    = "Manual",
+  title    = "AnthonyKag/roundR: Version 0.2.0-First release",
+  author   = "Antonios Kagialis",
+  year     = "2026",
+  doi      = "10.5281/zenodo.25145622",
+  url      = "https://github.com/AnthonyKag/roundR",
+  textVersion = paste(
+"Kagialis.(2026).AnthonyKag/roundR: Version 0.2.0-First release (Version v0.2.0) [Computer software]. https://doi.org/10.5281/zenodo.25145622"
+  )
+)
